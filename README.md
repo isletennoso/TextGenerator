@@ -1,4 +1,4 @@
-# workspace
+# TextGenerator
 
 汎用コード置き場
 
