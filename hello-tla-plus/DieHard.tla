@@ -1,5 +1,6 @@
 ------------------------------ MODULE DieHard ------------------------------
 EXTENDS Integers
+
 VARIABLE small, big
 
 TypeOK ==

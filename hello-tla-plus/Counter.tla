@@ -24,7 +24,7 @@ Init ==
 
 (* カウンタの値をプロセスのメモリに読み込む *)
 ReadStep(p) ==
-    /\ pc[p]   = "read"
+    /\ pc[p]   = "read"    \* enabling condition
     /\ memory' = [ memory EXCEPT ![p] = count ]
     /\ pc'     = [ pc EXCEPT ![p] = "write" ]
     /\ UNCHANGED << count >>
